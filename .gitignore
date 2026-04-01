@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Library/
+Temp/
+obj/
+Logs/
+*.csproj
+*.sln
